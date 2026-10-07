@@ -2,6 +2,8 @@
 Added missing image in credit page.
 Added Credit page.
 
+# October 6, 2026 - Hungry Updated
+Added 404 Page (You can click this page effects like this.)
 # July 2026 - First Websites github.io websites.
 First tamadowssr.github.io websites.
 
