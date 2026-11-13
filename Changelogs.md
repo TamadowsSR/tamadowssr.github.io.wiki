@@ -1,6 +1,7 @@
-# January 23, 2027 - TBD
+# January 2027 - TBD
 Added missing image in credit page.
 Added Credit page.
+Fix missing this page updated.
 
 # October 6, 2026 - Hungry Updated
 Added 404 Page (You can click this page effects like this.)
